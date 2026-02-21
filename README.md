@@ -23,5 +23,16 @@ The application allows asynchronous product imports through an API endpoint and 
 Clone the repository:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/giusepperenzetti/fullstack-laravel-dev-test.git
 cd products-import
+
+# 🔐 Admin Access
+
+You can access the Filament admin panel at:
+
+http://127.0.0.1:8000/admin
+
+Credentials:
+
+Email: admin@test.com  
+Password: password123
